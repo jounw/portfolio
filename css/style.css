@@ -166,10 +166,9 @@ ul { list-style: none; }
 
 .research-question {
   margin: var(--space-3) 0;
-  padding-left: var(--space-2);
-  border-left: 2px solid var(--color-accent);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.2rem;
+  font-style: italic;
+  font-size: 1.25rem;
   line-height: 1.5;
 }
 
