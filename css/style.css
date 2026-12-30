@@ -44,6 +44,10 @@
 
 html { scroll-behavior: smooth; }
 
+/* Never scroll sideways; clip keeps the sticky header working */
+html, body { overflow-x: clip; }
+body { overflow-wrap: break-word; }
+
 body {
   font-family: var(--font-sans);
   background: var(--color-bg);
