@@ -172,6 +172,8 @@ ul { list-style: none; }
   line-height: 1.5;
 }
 
+.research-question:first-child { margin-top: 0; }
+
 .intro-subtitle a,
 .intro-text p a {
   color: var(--color-text);
