@@ -591,6 +591,13 @@ ul { list-style: none; }
 
   .pub-links .pub-preview { display: inline-flex; }
 
+  /* Badge on top, link buttons in one row under the text */
+  .pub-body { display: flex; flex-direction: column; }
+  .pub-body .pub-meta { display: contents; }
+  .pub-body .pub-badge { align-self: flex-start; margin-bottom: var(--space-1); }
+  .pub-body .pub-links { order: 1; margin: var(--space-1) 0 0; }
+  .pub-body .pub-bibtex { order: 2; }
+
   .section {
     padding: var(--space-3) 0;
   }
