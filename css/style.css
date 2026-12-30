@@ -160,6 +160,25 @@ ul { list-style: none; }
   margin-bottom: var(--space-2);
 }
 
+.research-question {
+  margin: var(--space-3) 0;
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--color-accent);
+  font-size: 1.15rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.research-question-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
 .intro-subtitle a,
 .intro-text p a {
   color: var(--color-text);
